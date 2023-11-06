@@ -10,3 +10,7 @@ If you are interested in old and new robots, check out the section here!
 We also take a look back at old and new toy cars!  Check them out here:
 
 [TOY CARS!](https://github.com/PulsiveNostalgia/Nostalgic/wiki/Toy-Cars!)
+
+Don't forget the Board Games!  
+
+[BOARD GAMES!] (https://github.com/PulsiveNostalgia/Nostalgic/wiki/Board-Games)
